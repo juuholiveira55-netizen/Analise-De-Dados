@@ -1,3 +1,6 @@
+adiciona dados.csv
+
+
 date,home_team,away_team,home_score,away_score,tournament,city,country,neutral
 1956-09-23,Germany,Netherlands,2,1,Friendly,Essen,Germany,FALSE
 1957-07-28,Germany,England,1,1,Friendly,Stuttgart,Germany,FALSE
